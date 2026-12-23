@@ -1,6 +1,6 @@
 {
   "balanceUsd": "$0.00",
-  "exposureUsd": "$0.64",
+  "exposureUsd": "$0.65",
   "positionsCount": 2,
   "totalPnlUsd": "-$79.93",
   "lastTrades": [
@@ -35,5 +35,5 @@
       "size": "0.00"
     }
   ],
-  "updatedAt": "12/22/2026, 4:16:10 PM ET"
+  "updatedAt": "12/22/2026, 8:35:44 PM ET"
 }
