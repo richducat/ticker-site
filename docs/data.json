@@ -2,7 +2,7 @@
   "balanceUsd": "$0.00",
   "exposureUsd": "$0.66",
   "positionsCount": 2,
-  "totalPnlUsd": "-$71.83",
+  "totalPnlUsd": "-$79.93",
   "lastTrades": [
     {
       "side": "REDEEM NO",
@@ -35,5 +35,5 @@
       "size": "0.00"
     }
   ],
-  "updatedAt": "1/1/2027, 7:23:16 AM ET"
+  "updatedAt": "1/1/2027, 3:17:33 PM ET"
 }
